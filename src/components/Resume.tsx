@@ -37,7 +37,7 @@ const Resume = () => {
           </div>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="glass-card-hover p-6 rounded-2xl space-y-2">
-              <h4 className="text-xl font-heading font-bold text-primary">B.Tech Computer Science Engineering</h4>
+              <h4 className="text-xl font-heading font-bold text-primary">B.Tech Electrical Engineering</h4>
               <p className="text-muted-foreground">PDEU Gandhinagar</p>
               <p className="text-2xl font-bold text-accent">CGPA: 9.05</p>
             </div>
